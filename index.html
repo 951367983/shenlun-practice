@@ -495,7 +495,7 @@ main{padding:0}
   .navbtn{padding:9px 14px;font-size:14px}
   .timer{display:flex}
   .mobile-tabs{display:none}
-  .practice{
+  .practice.on{
     display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);
     height:calc(100dvh - 64px);
     min-height:0;
@@ -525,7 +525,7 @@ main{padding:0}
   .mtab{font-size:14px}
 }
 @media (min-width:1100px){
-  .practice{grid-template-columns:minmax(0,1.25fr) minmax(0,.95fr)}
+  .practice.on{grid-template-columns:minmax(0,1.25fr) minmax(0,.95fr)}
   .page{max-width:1040px}
 }
 @media print{
@@ -740,6 +740,65 @@ main{padding:0}
 .gjexp .trl p{margin:0 0 4px;font-size:12.5px;color:var(--muted);letter-spacing:.02em}
 .gjexp .trl li{list-style:none;margin:6px 0;padding-left:0}
 .gjexp .tno{font-family:var(--mono);color:var(--seal);margin-right:6px}
+
+/* ===== 道层：原理卡 ===== */
+.daogroup{margin:18px 0 10px;padding:10px 12px;background:var(--sheet);border-left:3px solid var(--pine)}
+.dg-h{font-family:var(--serif);font-size:15.5px;font-weight:700;letter-spacing:.03em;line-height:1.5}
+.dg-s{font-size:12.4px;color:var(--ink-2);line-height:1.75;margin-top:4px}
+.daogrid{display:grid;grid-template-columns:1fr;gap:10px;margin-top:10px}
+@media (min-width:760px){.daogrid{grid-template-columns:1fr 1fr}}
+.daocard{border:1px solid var(--line);background:var(--sheet);padding:12px 13px}
+.dc-h{display:flex;gap:7px;align-items:baseline;flex-wrap:wrap}
+.dc-k{font-family:var(--mono);font-size:10.5px;color:#fff;background:var(--pine);padding:1px 5px;border-radius:2px;letter-spacing:.04em;flex:none}
+.dc-n{font-family:var(--serif);font-size:14px;font-weight:700;line-height:1.5}
+.dc-c{font-size:11.8px;color:var(--muted);line-height:1.72;margin-top:5px;padding-bottom:6px;border-bottom:1px dotted var(--line-soft)}
+.dc-r{margin-top:7px}
+.dc-r b{display:block;font-size:10.8px;color:var(--seal);letter-spacing:.09em;font-weight:600;margin-bottom:2px}
+.dc-r p{margin:0;font-size:12.4px;line-height:1.8;color:var(--ink-2)}
+.dsig{display:inline-block;margin:2px 4px 0 0;padding:0 5px;border:1px solid var(--line);background:var(--sheettwo);font-size:11px;color:var(--ink)}
+.dc-w{margin-top:8px;padding-top:6px;border-top:1px dotted var(--line-soft);font-size:11.8px;line-height:1.75;color:var(--seal)}
+.daoban{border-left:3px solid var(--seal);background:var(--sheettwo);padding:10px 12px;font-size:12.6px;line-height:1.85;color:var(--ink);margin:12px 0}
+.daofind{border:1px solid var(--line);background:var(--sheet);padding:13px 14px;margin:14px 0 6px}
+.df-h{font-family:var(--serif);font-size:15px;font-weight:700}
+.df-s{font-size:12.3px;color:var(--ink-2);line-height:1.72;margin-top:4px}
+.df-in{display:flex;gap:8px;margin-top:10px}
+.df-in input{flex:1;min-width:0;border:1px solid var(--line);background:#fff;padding:8px 10px;font-size:13px;font-family:inherit;color:var(--ink);border-radius:0}
+.df-in input:focus{outline:2px solid var(--pine);outline-offset:-1px}
+.df-none{font-size:12.3px;color:var(--muted);line-height:1.72;margin:10px 0 0}
+.dfcard{border-top:1px solid var(--line);margin-top:10px;padding-top:9px}
+.dfc-h{font-family:var(--serif);font-size:13.5px;font-weight:700;display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}
+.dfc-m{font-size:11.5px;color:var(--muted);margin-top:5px}
+.dfc-a{font-size:12.3px;line-height:1.78;color:var(--ink-2);margin-top:5px}
+.dfc-w{font-size:11.5px;line-height:1.72;color:var(--seal);margin-top:4px}
+.daodemo{border:1px solid var(--line);background:var(--sheet);margin-bottom:8px}
+.daodemo summary{cursor:pointer;padding:10px 12px;list-style:none;display:flex;gap:8px;flex-wrap:wrap;align-items:baseline}
+.daodemo summary::-webkit-details-marker{display:none}
+.daodemo[open] summary{border-bottom:1px solid var(--line-soft);background:var(--sheettwo)}
+.dd-set{font-size:10.8px;color:#fff;background:var(--seal);padding:1px 6px;border-radius:2px;white-space:nowrap;flex:none}
+.dd-q{font-size:12.6px;line-height:1.7;color:var(--ink)}
+.dd-body{padding:10px 12px 12px}
+.dd-core{background:var(--sheettwo);border-left:3px solid var(--pine);padding:8px 10px;margin-bottom:8px}
+.dd-core b{font-size:10.8px;color:var(--seal);letter-spacing:.07em}
+.dd-core p{margin:3px 0 0;font-size:12.9px;line-height:1.8;font-weight:600}
+.dd-ps{margin:6px 0 2px}
+.dps{display:inline-block;font-size:10.8px;border:1px solid var(--pine);color:var(--pine);padding:0 6px;margin:0 5px 4px 0}
+.dd-how{margin:6px 0 0;padding-left:17px}
+.dd-how li{font-size:12.4px;line-height:1.86;color:var(--ink-2);margin-bottom:5px}
+.dd-blind{font-size:12.2px;line-height:1.76;color:var(--seal);border-top:1px dotted var(--line-soft);padding-top:7px;margin-top:6px}
+.trapcard{display:flex;gap:9px;border:1px solid var(--line);background:var(--sheet);padding:10px 12px;margin-bottom:8px}
+.tc-n{font-family:var(--mono);font-size:11px;color:var(--seal);padding-top:2px;flex:none}
+.trapcard b{font-size:13px;font-family:var(--serif)}
+.trapcard p{margin:3px 0 0;font-size:12.3px;line-height:1.8;color:var(--ink-2)}
+.daocheck{border:1px solid var(--line);background:var(--sheet);padding:12px 14px;margin:10px 0 4px}
+.daocheck b{font-family:var(--serif);font-size:14px}
+.daocheck ol{margin:6px 0 0;padding-left:18px}
+.daocheck li{font-size:12.5px;line-height:1.92;color:var(--ink-2)}
+
+.hdao{margin-top:11px;padding:9px 11px;background:var(--sheet);border-left:3px solid var(--seal)}
+.hd-h{font-size:11.8px;font-weight:700;color:var(--seal);letter-spacing:.05em}
+.hd-p{font-size:12px;line-height:1.75;margin-top:4px;color:var(--ink)}
+.hd-a{font-size:12.1px;line-height:1.76;margin-top:3px;color:var(--ink-2)}
+.hd-n{font-size:11.4px;line-height:1.7;margin-top:3px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -757,6 +816,7 @@ main{padding:0}
       <button class="navbtn" data-go="practice" aria-current="true">题架</button>
       <button class="navbtn" data-go="frame">答题框架</button>
       <button class="navbtn" data-go="bid">逻辑逼词</button>
+      <button class="navbtn" data-go="dao">道层</button>
       <button class="navbtn" data-go="lift">拉→夯</button>
       <button class="navbtn" data-go="history">批改记录</button>
       <button class="navbtn" data-go="methods">方法库</button>
@@ -892,6 +952,34 @@ main{padding:0}
     </div>
   </section>
 
+
+  <!-- ===== 视图：道层 ===== -->
+  <section class="view" id="view-dao">
+    <div class="page">
+      <div class="page-head">
+        <div>
+          <h1 class="page-title">道层：原理怎么进答案</h1>
+          <p class="page-desc">马原与政经在这里不是名词，是四种动作：立判准、归要点、判阶段、撑论证。每条原理都对上“材料里长什么样、该落成什么句、写歪是什么样”。</p>
+        </div>
+      </div>
+      <div class="daoban"><b>先说边界：</b>原理不产出要点。要点来自材料，原理只管“怎么读、怎么归、怎么判”。一条原理说不出它在材料里的依据句，就是贴标签；一句话说不出它替你做了什么判断，就是废话。这一页解决的是“看完题不知道从哪儿下手”，不是“帮你多背几条原理”。</div>
+      <div class="daofind">
+        <div class="df-h">材料信号 → 该调哪条原理</div>
+        <div class="df-s">贴一句题干或材料，按信号词匹配。例如“既要放得开又要管得住”“回款一拖半年”“村民不愿参与”“一哄而上”。</div>
+        <div class="df-in"><input id="daoInput" placeholder="粘贴题干／材料原句，回车或点“查”"><button class="btn btn-primary btn-sm" data-dao-run>查</button></div>
+        <div id="daoOut"></div>
+      </div>
+      <div id="daoPhil"></div>
+      <div id="daoEcon"></div>
+      <div class="secbar"><div class="sb-t">五类题型：道层各管一件事</div><div class="sb-d">同一套原理，不同题型只调其中一角。最后一列写“它不负责什么”——越界就答偏。</div></div>
+      <div id="daoTypemap"></div>
+      <div class="secbar"><div class="sb-t">六道真题的道层拆解</div><div class="sb-d">全部取自题库里已收录的河南卷，题干与要点可回题架逐题核对。看的是“判准从哪来、要点怎么归”，不是标准答案。</div></div>
+      <div id="daoDemos"></div>
+      <div class="secbar"><div class="sb-t">六种死法：原理最容易写成标签</div><div class="sb-d">这六条是规则批改里扣分最狠的写法，也都是我见过的真实答法。</div></div>
+      <div id="daoTrap"></div>
+      <div class="daocheck"><b>写完自检五问</b><ol id="daoCheck"></ol></div>
+    </div>
+  </section>
 
   <!-- ===== 视图：逻辑逼词 ===== -->
   <section class="view" id="view-bid">
@@ -4445,7 +4533,17 @@ function renderHint(q){
   if(!box) return;
   box.innerHTML = '<ol>'+tpl.map(t=>'<li>'+esc(t.replace('{D}',dims))+'</li>').join('')+'</ol>'
     +'<span class="hlink" data-act="frame" data-frame="'+q.type+'">看「'+esc(TYPE_NAME[q.type]||q.typeName)+'」完整框架 →</span>'
-    +'<span class="hlink" style="margin-left:12px" data-act="lift" data-lift="'+(TYPE_LIFT[q.type]||'ex')+'">句写不出味？看这句怎么夯 →</span>';
+    +'<span class="hlink" style="margin-left:12px" data-act="lift" data-lift="'+(TYPE_LIFT[q.type]||'ex')+'">句写不出味？看这句怎么夯 →</span>'
+    + (function(){
+        if(typeof DAO==='undefined'||!DAO.typemap) return '';
+        const dm = DAO.typemap.find(x=>x.t===(TYPE_NAME[q.type]||''));
+        if(!dm) return '';
+        return '<div class="hdao"><div class="hd-h">道层调用 · '+esc(dm.task)+'</div>'
+          +'<div class="hd-p">首选原理：'+esc(dm.p)+'</div>'
+          +'<div class="hd-a">'+esc(dm.act)+'</div>'
+          +'<div class="hd-n">它不负责：'+esc(dm.no)+'</div>'
+          +'<span class="hlink" data-act="dao">到「道层」按材料信号选原理 →</span></div>';
+      })();
   box.hidden = true;
   const b = $('#hintBtn'); b.textContent = '拆解思路'; b.setAttribute('aria-expanded','false');
 }
@@ -5005,6 +5103,81 @@ function wmCheck(){
     + '<p class="wmtip">机器只查三件机械的事：长短、字面重复、有没有统一起头。语义上的“一瓣包含另一瓣”（如“奋斗”盖住“努力”“不怕困难”）它查不出，要你自己问一句：这三句能不能互相替代。</p>';
 }
 
+const DAO = {"phil":[{"g":"一、唯物论：先看条件，再谈应该","sub":"这一组管“对策能不能落地”“评价公不公道”。凡是脱离材料条件谈应该怎么做的，都死在这里。","items":[{"k":"P1","n":"物质决定意识 / 一切从实际出发","c":"世界的本原是物质，意识是物质的反映；“一切从实际出发，实事求是”是它的方法论结论。","m":"动笔前先问一句：材料给的事实条件是什么（钱、人、权限、群众意愿）。对策只能在这些条件里生长。","s":["没条件硬上","照搬外地","规划脱离实际","群众不买账","财政无力","基础薄弱","没钱","缺人","条件不具备","财政吃紧"],"a":"对策句先写“针对……的具体条件”，再给动作；评价句把条件写进判断：“在……条件下可行，但……不具备”。","w":"只写“要实事求是”“要因地制宜”八个字，全篇找不到一个具体条件。"},{"k":"P2","n":"意识的能动作用（反作用）","c":"意识对物质具有能动的反作用，正确的意识能够指导实践、促进事物发展。","m":"理念、规划、信心可以写成“先导”，但必须挂在物质基础上；单独写“转变观念”是空的。","s":["思想不解放","等靠要","信心不足","规划引领","理念转变","精气神"],"a":"写成“以……理念引领……，靠……（具体载体）落地”，前半句讲意识，后半句必须落到物质动作。","w":"把“加强宣传引导、转变思想观念”当万能对策，不写谁来做、靠什么做。"},{"k":"P3","n":"规律的客观性与主观能动性","c":"规律是客观的，不以人的意志为转移；人能够认识规律、利用规律。","m":"生态、产业、治理题都要写出“是哪一条规律”：自然规律、市场规律、治理规律，不能笼统说“科学”。","s":["违背规律受罚","拔苗助长","一刀切","因地制宜","市场规律","生态承载","一放就乱","一管就死","运动式"],"a":"评价句写成“违背了……规律，因而……”；对策句写成“按……规律，把……调到……”。","w":"用“尊重规律”作结论，但前文没说是哪条规律、违背在哪里。"}]},{"g":"二、辩证法：一组一条，别混着用","sub":"申论的分析题、作文题，九成靠这一组撑起来。核心是四对：联系、发展、矛盾、质量互变。","items":[{"k":"P4","n":"联系的普遍性 / 系统优化（整体与部分）","c":"事物普遍联系；整体居于主导地位，部分影响整体；结构变化会引起功能变化。","m":"一堆散点先问：它们是不是一个系统的几个环节？按环节排，不按材料顺序排。","s":["强链补链延链","上下游","协同","各自为政","条块分割","一件事多部门","全链条"],"a":"概括题按“链条／层级／主体”归组，每组一个类别词；对策写“打通……与……之间的堵点”。","w":"五个做法平行罗列，彼此没有关系，读完不知道这套东西是怎么运转的。"},{"k":"P5","n":"发展的观点 / 过程论","c":"事物是变化发展的，发展的实质是新事物的产生和旧事物的灭亡。","m":"判断“现在处在哪个阶段”。答案要写出“从 A 到 B 的转变”，落点写“下一步的关键”。","s":["试点","起步","转型","从无到有","五年","阶段性","刚刚破题","一阵风","刚起步","老问题"],"a":"定性句写成“这是从……向……的转变”；结尾写“下一步的关键不在……，而在……”。","w":"只描述现状，不判阶段；落点写成“继续努力”这类没有方向的话。"},{"k":"P6","n":"对立统一（同一性与斗争性）","c":"矛盾双方既对立又统一，在一定条件下相互转化。","m":"题干给一对词（宽与制、硬与软、守与丢、快与稳），先找“互为条件”的那一句：没有 A 就没有 B。","s":["既要……又要","宽而有制","和而能容","硬设施与软服务","守正创新","两手抓","放得开管得住","一放就乱","一管就死","两头难"],"a":"不写“两者都重要”，写“以 A 保 B／以 B 促 A”，并给出转化的条件（靠什么机制）。","w":"“既要又要”式排比，没有主次、没有条件，读完不知道具体怎么做。"},{"k":"P7","n":"矛盾的普遍性与特殊性","c":"矛盾普遍存在；不同事物的矛盾各有其特点，同一事物在不同阶段也有不同特点。","m":"别人的经验能不能搬：共性可学，特殊性不可复制。落到“哪里不同、怎么调整”。","s":["学习外地经验","复制推广","一刀切","因地制宜","本地实际","水土不服"],"a":"写“共性在于……，但本地……不同，须调整为……”，把差异写成具体条件，不写“结合实际”。","w":"只说“要因地制宜”，不说和谁不同、不同在哪、因此要改哪一步。"},{"k":"P8","n":"主要矛盾与矛盾的主要方面（两点论与重点论）","c":"抓住主要矛盾；看问题要分清主流与支流。","m":"评价题必须先给“主流是什么”，再说支流；不是各打五十大板。","s":["总体向好但","有利有弊","成绩与问题","主流","个别地方","不能否定整体","不能因为个别否定整体","被问题遮住"],"a":"首句“总体……，主要问题在……”，结尾“但这些问题不改变……的基本判断”。","w":"“一方面……另一方面……”两端等重，读完不知道你到底是肯定还是否定。"},{"k":"P9","n":"量变质变（含“度”）","c":"量变是质变的必要准备，质变是量变的必然结果；度是保持事物质的数量界限。","m":"解释三件事：为什么要持续投入、为什么现在才见效、为什么一次就崩。也用来定“边界在哪”。","s":["长期","积累","持续","三年","常态化","一次就","口碑","临界","不影响交通不扰民","一阵风","反弹","回潮","种树","摘果","前人栽树","久久为功"],"a":"写“……不是一日之功，需……；但越过……这条线，就会……”。度要写成可操作的界（时间、音量、区域）。","w":"把“要坚持”当结论，没写积累什么、临界在哪、越界会怎样。"},{"k":"P10","n":"否定之否定（扬弃）","c":"辩证的否定是事物自身的否定，是扬弃——既克服又保留，发展是螺旋式上升。","m":"第三种方案往往是“保留合理内核＋抛弃过时形式”，不是折中、不是各让一步。","s":["守正创新","留改拆","融合","改造提升","老字号","传统与现代","在更高层面"],"a":"写“保留……（合理内核），舍弃……（过时形式），在更高层面实现……”。","w":"写成“各让一步”“取中间值”——那是折中，不是扬弃，第三家企业的分数就是这么丢的。"},{"k":"P4b","n":"（配套）结构决定功能","c":"系统的结构变化会引起功能变化——同样的要素，排列方式不同，效果不同。","m":"对比题、机制题专用：要素差不多，差别在“怎么排”。","s":["机制","流程","闭环","派单","议事","并联","串联"],"a":"写“同样是……，A 靠……串起来，B 靠……串起来，功能因此不同”。","w":"只说“A 有标准、B 有龙头”，不说这两种组织方式各自带来了什么功能差异。"}]},{"g":"三、认识论：从材料到答案的那一跳","sub":"概括题考第一次飞跃（现象→类别），对策题考第二次飞跃（认识→动作）。这一组直接决定“要点抬不抬得起来”。","items":[{"k":"P11","n":"实践是认识的基础","c":"实践是认识的来源、发展的动力、检验真理的唯一标准和目的。","m":"试点、评估、群众满意度都是“用实践检验”；对策要设计成能被检验的样子。","s":["试点","先行先试","评估","群众满意度","试运行","摸着石头过河","边试边改"],"a":"对策写“先……试点，边试边评，成熟后推广”，并给一条可检验的标准（退件率、投诉量、复购率）。","w":"把“加强调研”当实践，调研完干什么、拿什么判断对错，一句没有。"},{"k":"P12","n":"认识的两次飞跃","c":"从感性认识到理性认识，再从理性认识到实践。","m":"概括题就是第一次飞跃：从材料现象抽到类别词；对策题是第二次飞跃：把认识变成可执行动作。","s":["梳理概括","归纳","经验","规律","做法","主要表现","就事论事","只会抄材料"],"a":"每条要点写成“类别词＋具体做法”，先抬类别再落细节；只写细节会被判“复述材料”。","w":"停在现象层，把材料句子换个说法当要点，六条读完还是六件事。"},{"k":"P13","n":"真理的具体性 / 真理与价值的统一","c":"真理是具体的、有条件的；真理与价值在实践中统一。","m":"同一政策在甲地灵、乙地不灵，不是政策错，是条件不同。评价要“看对象、看条件、看效果”。","s":["水土不服","照搬","因地制宜","群众接受度","成本","可承受"],"a":"写“在……条件下成立；换到……则需调整为……”，把“有效”写成有条件的有效。","w":"用“绝对正确／完全错误”下判断，或者反过来用“都有道理”回避判断。"},{"k":"P14","n":"认识的反复性与无限性","c":"认识具有反复性和无限性，追求真理是一个永无止境的过程。","m":"治理没有一劳永逸：要“回头看”、要动态调整、要留接口。","s":["反弹","回潮","新问题","动态调整","长效机制","回头看","迭代"],"a":"结尾写“建立……的动态调整机制”，不写“彻底解决”“根本杜绝”。","w":"承诺“一次性根治”，方案里没有复盘和调整的口子。"}]},{"g":"四、唯物史观：申论里最容易被低估的一组","sub":"河南卷近年高频考“群众参与、共建共治、人的价值”，这一组就是这些题的判准来源。","items":[{"k":"P15","n":"社会存在与社会意识","c":"社会存在决定社会意识；社会意识具有相对独立性，并能反作用于社会存在。","m":"文化、习俗、观念类材料，先看经济条件与利益结构，再看观念怎么反作用。","s":["移风易俗","文化认同","村规民约","观念落后","乡愁","标识","人情负担"],"a":"写“……观念的形成有其现实根源，改变观念要同时改变……（利益、成本、场景）”。","w":"只写“加强宣传引导”，不问这个观念背后是谁的利益、什么成本在支撑它。"},{"k":"P16","n":"生产力与生产关系、经济基础与上层建筑","c":"生产力决定生产关系，生产关系反作用于生产力；经济基础决定上层建筑。","m":"改革、制度、审批、产权、集体经济，本质都是“调整关系以适应发展”。","s":["改革","制度创新","放管服","产权","流转","集体经济","审批","机制","入股","体制不顺","多头管理","权责不清"],"a":"写“原有的……已不适应……，通过……调整，释放……活力”，把“改什么关系”写清楚。","w":"把制度创新写成“完善制度”“健全机制”四个字，不写调整了谁和谁的关系。"},{"k":"P17","n":"人民群众是历史的创造者 / 群众路线","c":"人民群众是社会历史的主体和创造者；一切为了群众，一切依靠群众，从群众中来，到群众中去。","m":"凡“群众参与、群众首创、群众满意”的材料，判准是“主体性”，不是“服务量”。","s":["群众点单","议事会","共建共治共享","要我做变我要做","屋场会","居民主理人","满意度","志愿服务","不愿参与","无人议事","干部干群众看","上热下冷","群众旁观"],"a":"定性句写“把群众从对象变主体”；做法写清“由谁议、由谁干、由谁评”三个环节。","w":"把群众写成“受服务对象”，通篇只写“提供更多、更好的服务”。"},{"k":"P18","n":"人的价值 / 人的全面发展","c":"人的价值在于创造价值、在于对社会的责任和贡献；人的全面发展是社会发展的目的。","m":"碰到“人的价值”“获得感”这类题，落点必须落在人身上，不能落在指标、品牌、排名上。","s":["焕发新价值","获得感","尊严","成长","每个人","留得下","有奔头"],"a":"结尾写“发展的尺度最终落在人的……上”，把“人”写成目的而不是手段。","w":"结尾落在“提升治理水平”“打造城市品牌”上——正确，但不是这道题要的那一分。"}]}],"econ":[{"t":"政治经济学：把“经济现象”翻译成“关系问题”","sub":"申论材料里的产业、就业、分配、内卷，本质都是生产关系与利益关系。这一组不是为了写术语，是为了把现象解释成机制。","items":[{"k":"E1","n":"商品二因素（使用价值与价值）","c":"商品是使用价值和价值的统一体；使用价值是价值的物质承担者。","m":"看一个产品或服务，问两句：对谁有用（使用价值），成本几何（价值）。两头都要说。","s":["卖不动","有特色没市场","体验","手工成本","定价","叫好不叫座"],"a":"分析句写“它有……的使用价值，但……的成本使价值难以实现”，把“叫好不叫座”拆成两句。","w":"只谈情怀不谈成本，或只算成本不问需求，两种都答不全。"},{"k":"E2","n":"劳动二重性（具体劳动与抽象劳动）","c":"具体劳动创造使用价值，抽象劳动形成价值。","m":"手工与机器、非遗与标准化，本质是“具体劳动的差异化”与“抽象劳动的效率”。不是二选一。","s":["手工","机器","标准化","非遗","批量","个性化","限量"],"a":"写“以……保住具体劳动的独特性，以……提升抽象劳动的效率”，即两条腿走路。","w":"把手艺和机器对立，答案变成“要保护传统”或“要现代化”的站队。"},{"k":"E3","n":"价值规律","c":"价值量由社会必要劳动时间决定，交换以价值量为基础实行等价交换；价值规律调节生产、刺激效率、优胜劣汰。","m":"价格战、低价内卷、同质化、果贱伤农，都是“个别劳动时间高于社会必要水平”或“供过于求”。","s":["价格战","低价","同质化","内卷","果贱伤农","滞销","薄利","卖不动","降价","叫好不叫座"],"a":"写成“个别成本高于社会必要水平／供给超过需求，价格下行，利润被挤压”；对策落到差异化、降本、组织化。","w":"把“内卷式竞争”当态度问题，写“加强引导、规范秩序”，一句机制都没有。"},{"k":"E4","n":"资本循环与周转","c":"资本循环经过购买、生产、销售三个阶段；周转速度影响年剩余价值量。","m":"账款拖欠、融资难、回款慢，本质是“循环卡在某一环、周转变慢”，不是“缺钱”两个字。","s":["回款","拖欠","账期","融资","资金链","周转","垫资","回款慢"],"a":"写“资金停留在……环节，周转放缓”，对策写“缩短账期、清理拖欠、提供过桥融资”。","w":"只写“加大金融支持力度”，不说卡在哪个环节、钱为什么转不动。"},{"k":"E5","n":"社会再生产 / 生产与消费","c":"社会再生产要求各部类保持比例；生产决定消费，消费反作用于生产。","m":"供给与需求错配，就是“生产结构不适应需求结构”，不是“东西不够多”。","s":["供需错配","有供给没需求","需求外溢","问需于民","适老化","嵌入式","闲置"],"a":"写“供给……与需求……不匹配”，对策写“按需求重塑供给”，并用“谁的需求”把话说实。","w":"一味“扩大供给、增加投入”，不问需求在哪、谁在用。"},{"k":"E6","n":"分配关系（必要劳动与剩余劳动、按劳分配与按要素分配）","c":"国民收入经初次分配和再分配；坚持按劳分配为主体、多种分配方式并存。","m":"劳动报酬占比、灵活就业权益、共同富裕、补贴，都是分配关系问题。","s":["工资","社保","灵活就业","权益","分红","共同富裕","补贴","提成"],"a":"写“在初次分配中提高劳动报酬比重／在再分配中加强……”，把“保障权益”落到具体环节。","w":"把权益问题写成“企业要有良心、要讲社会责任”，那是道德呼吁不是机制。"},{"k":"E7","n":"平均利润率与资本流动","c":"资本在部门间流动，形成平均利润率；利润率高的部门吸引资本进入。","m":"“一哄而上”、同质化项目，是资本追逐高利润率导致的过度进入，不是单纯的政绩冲动。","s":["一哄而上","跟风","民宿","光伏","重复建设","同质化","扎堆"],"a":"写“高利润率引来集中进入，供给迅速扩张，利润率回落”，对策写错位发展、提高准入门槛。","w":"把重复建设全归因为“政绩观偏差”，漏掉背后的经济机制，对策就只能写“端正观念”。"},{"k":"E8","n":"生产相对过剩","c":"生产相对过剩是相对于有支付能力的需求而言的过剩，不是绝对多余。","m":"产能过剩、卖难、库存，要写“有效需求不足”，不是“生产太多了要减产”。","s":["产能过剩","库存","卖难","消费不足","内需","有货没人买"],"a":"写“相对过剩——不是绝对多余，而是……的购买力／需求没跟上”，再谈拓需求与调结构。","w":"一句“供大于求，应减少生产”就收尾，把结构问题当成数量问题。"},{"k":"E9","n":"（县域专用）生产关系适应生产力","c":"生产关系一定要适合生产力的性质，这是经济社会发展的基本规律。","m":"集体经济、合作社、土地流转、入股分红，本质是“把分散的要素组织起来”，属于生产关系调整。","s":["合作社","入股","分红","流转","集体经济","托管","抱团","组织化"],"a":"写“分散经营难以……，通过……（组织形式）把要素组织起来，降低……成本、提高……效率”。","w":"只写“发展集体经济、增加收入”，不写用什么组织形式、解决了分散经营的哪个具体问题。"}]}],"typemap":[{"t":"概括归纳","task":"归类：把散点收成几类","p":"P4 系统优化 · P12 两次飞跃","act":"先定分组轴（环节／层级／主体），每条写成“类别词＋具体做法”，组内不重叠、组间不漏项。","no":"判断好坏，不要写评价和感想。"},{"t":"综合分析","task":"定性：给一把尺子","p":"P6 对立统一 · P7 特殊性 · P8 主要方面","act":"首句给判断（是什么、用什么标准判），中段按材料分面印证，末句给条件或落点。","no":"罗列材料，复述三段材料等于零分。"},{"t":"对策建议","task":"归因：问题从哪来","p":"P1 从实际出发 · P3 规律 · P16 生产关系","act":"每条先写“针对……”，再写主体动作，末尾给可检验的落点或量化标准。","no":"表态，不要写“高度重视、加强领导”。"},{"t":"应用文","task":"定位：写给谁、要他做什么","p":"P17 群众路线 · P11 实践","act":"先定文种与身份，骨架按“缘起—做法—要求”，语体跟着对象走。","no":"文采，格式错一项先扣分。"},{"t":"大作文","task":"立意与分论点层级","p":"P5 发展 · P9 量变质变 · P10 扬弃","act":"分论点要么三层递进（是什么—为什么—怎么办），要么三个同层切口，不能一半一层一半两层。","no":"堆例子，论据必须回到论点。"}],"demos":[{"id":"t26q1","set":"2026 河南县级 · 综合分析 20 分","q":"谈谈对“运营师的价值不仅在于‘我为你做了什么’，更在于‘我们一起成就了什么’”的理解。","core":"判准是“主体性”：价值不看替村民做了多少事，看村民多了多少能力。","ps":["P17 人民群众是历史的创造者","P11 实践是认识的基础","P1 从实际出发"],"how":["定性句只写一件事：从“替人做”转向“带人做”。抓住这一句，后面三条做法才不会写成服务清单。","三条做法用“人—物—制度”三层归：传技术是给人能力，盘活闲置是给资源，屋场会与主理人是给机制。材料顺序可以乱，答题顺序按这三层排。","落点必须回到“内生动力”：能力、资源、机制都留在村里，不依赖外人。这一句是 P17 的直接落点。"],"blind":"不懂这条原理，最容易写成“运营师帮助村民增收、带动就业、促进振兴”——全对，但把“主体”写成了“对象”，定性分和落点分同时丢。"},{"id":"t26q2","set":"2026 河南县级 · 概括归纳 20 分","q":"谈谈 B 区是如何实现“宽而有制、和而能容”的。","core":"“宽”与“制”是一对矛盾的两面：制的存在，才使宽可持续。","ps":["P6 对立统一","P9 量变质变（度）","P5 发展"],"how":["六个要点不是六条并列经验，是一条链：放开（宽）→ 便利（便）→ 立界（制）→ 监管（管）→ 包容（容）→ 升级（升）。开篇一句“以制保宽”，六条就串起来了。","“不影响交通、不扰民”就是“度”：写成可执行的界（区域、时段、音量、自检频次），而不是“合理把握”。","“容”是同一性的体现：把居民的休息权和商户的经营权放在同一套规则里，而不是各让一步。"],"blind":"不懂这一层，就会写成“既要放宽又要管住、既要便利又要规范”的排比，六条并列，读完不知道 B 区到底强在哪。"},{"id":"t25q3","set":"2025 河南县乡 · 综合分析 20 分","q":"谈谈对“把更多精力投入在‘种树’上，而非静待成熟再‘摘果’”的理解。","core":"这是时间维度上的判断：投入在前、收益在后，中间的差额只能靠持续投入填。","ps":["P9 量变质变","因果关系的延时性","P3 规律"],"how":["定性句写“人才工作要前移”：把钱花在培育期，而不是成熟后高价挖人。这一句立住，全篇就顺。","四条做法本身是时序链：搭平台（育苗）→ 给实战（蹲苗）→ 优环境（沃土）→ 建长效（成林）。答题必须按这个顺序，打乱就散。","落点写“人才与县域共同成长”，这是把“种树”的收益写成双向的，避免只写“留住人才”。"],"blind":"不懂量变质变，就会写成“要重视人才培养、加大投入、久久为功”——正确但空洞，四条做法也归不成链。"},{"id":"t24q3","set":"2024 河南县级 · 综合分析 20 分","q":"分析点评“良好的政务服务环境如同清新的空气，同时也是个易碎品”。","core":"两个喻体各指一种属性，而且不对称：积累很慢，崩塌很快。","ps":["P7 矛盾的特殊性","P9 量变质变（不对称）","P8 主流与支流"],"how":["先分定性：“清新的空气”说的是不可或缺、普惠共享、日用不觉；“易碎品”说的是一处梗阻就毁掉整体感受。两个比喻不能合成一句“很重要”。","再写转化：正因为普惠、日常，才更容易被一个细节击穿——这就是同一性，也是本题最值钱的一句。","问题清单按“不会办—打不通—不落地—覆盖低—不到位—泄露”排，从“办不成”到“不放心”，正好对应“空气”被污染的六种方式。"],"blind":"不懂特殊性，就会把两个比喻一起夸一遍，然后罗列六个问题，最后写“要加强服务”——定性分丢一半。"},{"id":"t23q4","set":"2023 河南县级 · 综合分析 20 分","q":"谈谈对“‘近邻’为基、‘聚邻’为要、‘惠邻’为本”的理解。","core":"三者不是三件事，是一个有次序的结构：位置近了才聚得起来，聚起来才谈得上实惠。","ps":["P4 系统优化（结构决定功能）","P5 发展（层层递进）","P17 群众路线"],"how":["每一条先写“怎么做到”，再写“为什么是这一层”：近＝空间与组织贴近（去三化、网格到楼栋），聚＝认同与议事（文化标识、议事厅），惠＝服务可感（养老托育、帮办代办）。","必须单独写一句关系：基是前提、要是方法、本是目的。这一句是本题的分水岭。","关系句不能写成“三者缺一不可”这种通用话，要说清“离开近，聚无处落；离开聚，只能干部单干；离开惠，前两者空转”。"],"blind":"不懂结构，就写成三条并列做法，每条都很实，但“理解”二字没答——20 分题最多拿 12 分。"},{"id":"t23q2","set":"2023 河南县级 · 对比分析 20 分","q":"对比分析 A 镇、B 镇两种探索在发展理念、路径选择上的不同。","core":"对比必须先有共同的比较基准，再逐维比；比完不判优劣，判适用条件。","ps":["P7 矛盾的特殊性","P8 两点论","P4b 结构决定功能"],"how":["开篇先给共同点：都面对小散乱、以次充好，监管收效甚微。没有这个基准，“不同”就没有意义。","四个维度逐维对齐：理念（标准先行／龙头带动）、路径（先立规再授权／先引龙头再扩散）、主体（协会牵头／企业主导）、风险（门槛高覆盖小／依赖单点）。","结论写“可并行”：以标准守底线，以龙头抬上限。这是两点论的用法——不是各打五十大板，是各管一段。"],"blind":"不懂特殊性，就容易写成“A 镇做法好、B 镇有风险”的单向评价，把对比题答成评价题，维度分全丢。"}],"traps":[{"h":"只写原理名，不落具体矛盾","d":"“这体现了矛盾的普遍性”——阅卷人看不到你分析了什么。原理必须换成一个具体判断：是哪两方对立、在什么条件下转化。"},{"h":"一段堆三个原理","d":"原理是框架不是装饰。一段一个原理，用透它；堆三个，说明一个也没用上。"},{"h":"用原理替代要点","d":"采分点来自材料。原理帮你找到、归好、说清，但答案里必须有关键事实：谁、做了什么、结果如何。"},{"h":"政经术语直搬进答案","d":"“剩余价值”“平均利润率”写进申论答案会很怪。翻成白话：“劳动报酬占比偏低”“同质化项目集中进入、利润被摊薄”。"},{"h":"辩证变成和稀泥","d":"“既要又要”如果没有主次、没有条件、没有边界，就不是辩证，是没观点。真正的辩证一定给得出“靠什么机制兼顾”。"},{"h":"把扬弃写成折中","d":"扬弃要说清保留了什么、舍弃了什么、在哪个更高层面统一；折中只是“各让一步”，两者判分完全不同。"}],"checks":["这条原理，我是从材料的哪一句看出来的？（说不出句子，就是贴标签）","它帮我做出了什么判断？（定性、归因、分层，总得占一个）","这个判断在答案里落在哪一句？（落不了句，就是多余的）","我有没有把原理当成要点本身？（要点必须是材料里的事实）","换一条原理，结论会不会变？（会变，说明这条真的在起作用）"]};
+
+/* ===== 道层：马原 / 政经 → 申论动作 ===== */
+function daoCard(it){
+  return '<div class="daocard">'
+    +'<div class="dc-h"><span class="dc-k">'+esc(it.k)+'</span><span class="dc-n">'+esc(it.n)+'</span></div>'
+    +'<div class="dc-c">'+esc(it.c)+'</div>'
+    +'<div class="dc-r"><b>方法论</b><p>'+esc(it.m)+'</p></div>'
+    +'<div class="dc-r"><b>材料里长什么样</b><p>'+it.s.map(x=>'<span class="dsig">'+esc(x)+'</span>').join('')+'</p></div>'
+    +'<div class="dc-r"><b>落成什么句子</b><p>'+esc(it.a)+'</p></div>'
+    +'<div class="dc-w"><b>用错的样子：</b>'+esc(it.w)+'</div>'
+    +'</div>';
+}
+
+function renderDao(){
+  $('#daoPhil').innerHTML = DAO.phil.map(g=>
+    '<div class="daogroup"><div class="dg-h">'+esc(g.g)+'</div><div class="dg-s">'+esc(g.sub)+'</div></div>'
+    +'<div class="daogrid">'+g.items.map(daoCard).join('')+'</div>').join('');
+
+  $('#daoEcon').innerHTML =
+    '<div class="daogroup"><div class="dg-h">'+esc(DAO.econ[0].t)+'</div><div class="dg-s">'+esc(DAO.econ[0].sub)+'</div></div>'
+    +'<div class="daogrid">'+DAO.econ[0].items.map(daoCard).join('')+'</div>';
+
+  $('#daoTypemap').innerHTML = '<div class="tblwrap"><table class="bidtab">'
+    +'<colgroup><col style="width:12%"><col style="width:19%"><col style="width:23%"><col style="width:32%"><col style="width:14%"></colgroup>'
+    +'<thead><tr><th>题型</th><th>道层要解决什么</th><th>首选原理</th><th>落成什么动作</th><th>它不负责</th></tr></thead><tbody>'
+    + DAO.typemap.map(r=>'<tr><td><b>'+esc(r.t)+'</b></td><td>'+esc(r.task)+'</td><td>'+esc(r.p)+'</td><td>'+esc(r.act)+'</td><td style="color:var(--muted)">'+esc(r.no)+'</td></tr>').join('')
+    +'</tbody></table></div>';
+
+  $('#daoDemos').innerHTML = DAO.demos.map((d,i)=>
+    '<details class="daodemo"'+(i===0?' open':'')+'>'
+    +'<summary><span class="dd-set">'+esc(d.set)+'</span><span class="dd-q">'+esc(d.q)+'</span></summary>'
+    +'<div class="dd-body">'
+    +'<div class="dd-core"><b>道层判准</b><p>'+esc(d.core)+'</p></div>'
+    +'<div class="dd-ps">'+d.ps.map(x=>'<span class="dps">'+esc(x)+'</span>').join('')+'</div>'
+    +'<ol class="dd-how">'+d.how.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>'
+    +'<div class="dd-blind"><b>不懂这一层，会写成什么：</b>'+esc(d.blind)+'</div>'
+    +'</div></details>').join('');
+
+  $('#daoTrap').innerHTML = DAO.traps.map((t,i)=>
+    '<div class="trapcard"><span class="tc-n">'+String(i+1).padStart(2,'0')+'</span><div><b>'+esc(t.h)+'</b><p>'+esc(t.d)+'</p></div></div>').join('');
+
+  $('#daoCheck').innerHTML = DAO.checks.map(x=>'<li>'+esc(x)+'</li>').join('');
+
+  const inp = $('#daoInput');
+  if(inp) inp.onkeydown = e=>{ if(e.key==='Enter'){ e.preventDefault(); daoMatch(); } };
+}
+
+function daoMatch(){
+  const inp = $('#daoInput'), out = $('#daoOut');
+  if(!inp||!out) return;
+  const q = (inp.value||'').replace(/\s/g,'');
+  if(!q){ out.innerHTML = '<p class="df-none">先贴一句题干或材料，再查。</p>'; return; }
+  const all = [];
+  DAO.phil.forEach(g=>g.items.forEach(it=>all.push(it)));
+  DAO.econ[0].items.forEach(it=>all.push(it));
+  const hitOf = k=>{
+    const parts = k.split(/…+|\.\.\./).map(x=>x.trim()).filter(Boolean);
+    if(!parts.length) return false;
+    return parts.every(x=>q.indexOf(x)>=0);
+  };
+  const hits = all.map(it=>({it:it, hit:it.s.filter(hitOf)}))
+    .filter(x=>x.hit.length).sort((a,b)=>b.hit.length-a.hit.length).slice(0,4);
+  if(!hits.length){
+    out.innerHTML = '<p class="df-none">没有命中信号词。这种情况通常是这句话本身不带“关系特征”——直接看下面的题型映射表，按题型选原理，别硬套。</p>';
+    return;
+  }
+  out.innerHTML = hits.map(h=>'<div class="dfcard">'
+    +'<div class="dfc-h"><span class="dc-k">'+esc(h.it.k)+'</span>'+esc(h.it.n)+'</div>'
+    +'<div class="dfc-m">命中：'+h.hit.map(x=>'<span class="dsig">'+esc(x.split(/…+|\.\.\./).map(y=>y.trim()).filter(Boolean).join('+'))+'</span>').join(' · ')+'</div>'
+    +'<div class="dfc-a"><b>该写：</b>'+esc(h.it.a)+'</div>'
+    +'<div class="dfc-w"><b>写歪：</b>'+esc(h.it.w)+'</div>'
+    +'</div>').join('');
+}
+
 function renderBid(){
 
   const d = BID.demo;
@@ -5326,6 +5499,7 @@ function go(v){
   if(v==='bid') renderBid();
   if(v==='lift') renderWM();
   if(v==='lift'){ renderLift(); renderPlay(); }
+  if(v==='dao' && !$('#daoPhil').innerHTML) renderDao();
   if(v==='gongji') renderGongji();
   if(v==='practice'){ const ta=$('#answer'); if(ta && document.activeElement!==ta){} }
 }
@@ -5352,7 +5526,7 @@ document.addEventListener('click', e=>{
     b.setAttribute('aria-expanded', String(open));
     return;
   }
-  const t = e.target.closest('[data-go],[data-set-open],[data-set],[data-jump],[data-cat],[data-rec],[data-act],[data-mid],[data-ftype],[data-gkind],[data-gjo],[data-gjsub],[data-gjreset],[data-frame-toggle],[data-lift-open],[data-lift-step],[data-lift-all],[data-lift-reset],[data-play-toggle]');
+  const t = e.target.closest('[data-go],[data-set-open],[data-set],[data-jump],[data-cat],[data-rec],[data-act],[data-mid],[data-ftype],[data-gkind],[data-gjo],[data-gjsub],[data-gjreset],[data-frame-toggle],[data-lift-open],[data-lift-step],[data-lift-all],[data-lift-reset],[data-play-toggle],[data-dao-run]');
   if(!t) return;
 
   if(t.dataset.gkind){
@@ -5407,6 +5581,11 @@ document.addEventListener('click', e=>{
   }
   if(t.dataset.act==='bid'){
     go('bid');
+    return;
+  }
+  if(t.dataset.act==='dao'){
+    go('dao');
+    if(!$('#daoPhil').innerHTML) renderDao();
     return;
   }
   if(t.dataset.act==='play'){
@@ -5476,6 +5655,7 @@ document.addEventListener('click', e=>{
     }
     return;
   }
+  if(t.hasAttribute('data-dao-run')){ daoMatch(); return; }
   if(t.dataset.rec){
     const rec = store.records[+t.dataset.rec];
     if(!rec) return;
