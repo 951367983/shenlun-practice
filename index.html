@@ -780,6 +780,30 @@ main{padding:0}
 .dd-core{background:var(--sheettwo);border-left:3px solid var(--pine);padding:8px 10px;margin-bottom:8px}
 .dd-core b{font-size:10.8px;color:var(--seal);letter-spacing:.07em}
 .dd-core p{margin:3px 0 0;font-size:12.9px;line-height:1.8;font-weight:600}
+/* 走一遍 */
+.walk{border:1px solid var(--line);background:var(--sheet);margin:12px 0 6px}
+.wk-hd{padding:10px 13px;border-bottom:1px solid var(--line-soft);background:var(--sheettwo)}
+.wk-t{font-family:var(--serif);font-size:15px;font-weight:700;line-height:1.5}
+.wk-s{font-size:12.2px;color:var(--ink-2);line-height:1.75;margin-top:4px}
+.wk-mat{padding:11px 13px;border-bottom:1px solid var(--line-soft)}
+.wk-mat b{display:block;font-size:10.5px;color:var(--seal);letter-spacing:.08em;margin-bottom:4px}
+.wk-mat p{margin:0 0 3px;font-size:12.5px;line-height:1.8;color:var(--ink)}
+.wk-mat p i{font-style:normal;font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-right:6px}
+.wk-step{padding:11px 13px;border-bottom:1px solid var(--line-soft)}
+.wk-h{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.wk-n{font-family:var(--mono);font-size:10px;color:#fff;background:var(--pine);padding:1px 5px;flex:none}
+.wk-step.scarce .wk-n{background:var(--seal)}
+.wk-tt{font-family:var(--serif);font-size:13.8px;font-weight:700;line-height:1.5}
+.wk-tag{font-size:10.5px;color:var(--seal);border:1px solid var(--seal);padding:0 4px;flex:none}
+.wk-b{margin-top:6px;font-size:12.4px;line-height:1.86;color:var(--ink-2)}
+.wk-b ul{margin:4px 0 0;padding-left:17px}
+.wk-b li{margin-bottom:3px}
+.wk-out{margin-top:7px;padding:8px 10px;background:var(--sheettwo);border-left:3px solid var(--pine);font-size:12.4px;line-height:1.82;color:var(--ink)}
+.wk-out b{color:var(--pine);font-size:10.5px;letter-spacing:.06em;display:block;margin-bottom:2px}
+.wk-why{margin-top:6px;padding-left:9px;border-left:2px solid var(--seal);font-size:12.1px;line-height:1.78;color:var(--seal)}
+.wk-why b{color:var(--seal)}
+.wk-bad{margin-top:6px;padding:8px 10px;background:#fff;border:1px dashed var(--line);font-size:12.2px;line-height:1.8;color:var(--muted)}
+.wk-bad b{color:var(--seal)}
 .dd-pairs{margin:0 0 8px;padding:8px 10px;border:1px solid var(--line);background:var(--sheet)}
 .dd-pairs b{display:block;font-size:10.5px;color:var(--seal);letter-spacing:.08em;margin-bottom:3px}
 .dd-pairs p{margin:0;font-size:12.5px;line-height:1.8;color:var(--ink)}
@@ -1061,6 +1085,89 @@ main{padding:0}
       <div id="daoFive"></div>
       <div class="secbar"><div class="sb-t">五类题型：道层各管一件事</div><div class="sb-d">同一套原理，不同题型只调其中一角。最后一列写“它不负责什么”——越界就答偏。</div></div>
       <div id="daoTypemap"></div>
+      <div class="secbar"><div class="sb-t">走一遍：一道题，从材料第一句到答案最后一句</div><div class="sb-d">上面那些是地图，这一段是走一遍。每一步都把“你在纸上要落下的东西”单独框出来，并写明这一步为什么不能省。八步里，第 1 步和第 5 步直接产出采分点，第 2—4 步决定要点怎么排、重心放哪，第 6 步决定你会不会白占字数。</div></div>
+      <div class="walk">
+        <div class="wk-hd">
+          <div class="wk-t">2026 河南县级 · 概括归纳 20 分 · 不超过 300 字</div>
+          <div class="wk-s">问：B 区是如何实现“宽而有制、和而能容”的？——注意，题目已经把“宽、制、容”三个字给你了，它要的不是这三个字，是三者怎么互相成立。</div>
+        </div>
+        <div class="wk-mat">
+          <b>材料（要点重写，非原文）</b>
+          <p><i>①</i>这条街过去一律禁摆，商户和城管打游击，一年清理上千次，越清越多。</p>
+          <p><i>②</i>现在改成商户线上申请、部门审核，一街一策，不搞一刀切，普通街区也能申请。</p>
+          <p><i>③</i>批准的前提是不影响交通、不扰民，同时划定经营区域、时段和音量上限。</p>
+          <p><i>④</i>商户每周上传自检照片，执法队随机抽查；一年内违规三次，取消外摆资格。</p>
+          <p><i>⑤</i>结果：街区有了烟火气，居民投诉不升反降，两条街做成了特色场景。</p>
+        </div>
+
+        <div class="wk-step scarce">
+          <div class="wk-h"><span class="wk-n">01</span><span class="wk-tt">划事实：只划“谁做了什么、结果如何”</span><span class="wk-tag">这一半步出采分点</span></div>
+          <div class="wk-b">产出六件事：①变禁摆为可申请；②线上申报、一街一策；③划区域时段音量；④自检＋抽查＋三次退出；⑤投诉下降、成场景；⑥多方（商户、居民、市民）诉求兼容。
+            <ul><li>不划“精细化”“以人为本”这类评价词——那是你的判断，不是材料的事实。</li><li>划完数一遍：六件事，对应六条要点，一条不能少。</li></ul></div>
+          <div class="wk-out"><b>纸上落下的东西</b>六个动词：申请、申报、划界、抽查、退出、兼容。</div>
+          <div class="wk-why"><b>为什么不能省：</b>采分点全部来自这一步。这里漏一个动作，后面无论写得多漂亮，都少一条分。</div>
+        </div>
+
+        <div class="wk-step scarce">
+          <div class="wk-h"><span class="wk-n">02</span><span class="wk-tt">排关系：这六件事是一条链，不是六条经验</span></div>
+          <div class="wk-b">顺序：准入（放）→ 办理（便）→ 立界（制）→ 监管（管）→ 兼容（容）→ 升级（升）。
+            <ul><li>判据用“缺了前一件，后一件成不成立”：没有“可申请”，就谈不上“线上申报”；没有“划界”，“抽查”就没有依据；没有“三次退出”，“容”就守不住。</li><li>排得出来的，才叫经验；排不出来的，只能叫罗列。</li></ul></div>
+          <div class="wk-out"><b>纸上落下的东西</b>一条链的六个环节名，每个环节一个字。</div>
+          <div class="wk-why"><b>为什么不能省：</b>不排关系，答案就是六条并列。读完六条，阅卷人不知道 B 区到底强在哪——它强在“有退出”，不在“放宽”。</div>
+        </div>
+
+        <div class="wk-step">
+          <div class="wk-h"><span class="wk-n">03</span><span class="wk-tt">找矛盾对：先列出来，再判哪一对决定答案</span></div>
+          <div class="wk-b">列四对：宽 ↔ 制　｜　便利 ↔ 秩序　｜　包容 ↔ 边界　｜　放开 ↔ 退出。
+            <ul><li>决定性的是“宽／制”：这里的“制”不是给“宽”打折，而是让“宽”能长期存在的条件。</li><li>要排除的误判：把它当成“宽多一点还是制多一点”的配比问题——那是折中，不是这题要的关系。</li></ul></div>
+          <div class="wk-out"><b>纸上落下的东西</b>一对矛盾＋一句关系判断：以制保宽。</div>
+          <div class="wk-why"><b>为什么不能省：</b>这一步决定第 5 步的重心。判成“配比”，六条要点会写得一样重；判成“条件”，界和管两条就必须写细。</div>
+        </div>
+
+        <div class="wk-step">
+          <div class="wk-h"><span class="wk-n">04</span><span class="wk-tt">逼判断：把关系压成一句能用的话</span></div>
+          <div class="wk-b">“宽不是放任，是把‘度’写成可检查的界；正因为有这条界，宽才守得住。”
+            <ul><li>检验标准：这句话能不能反过来推出一条对策？能，就是真判断。</li><li>不能用的判断长这样：“宽和制相辅相成”——推不出任何动作。</li></ul></div>
+          <div class="wk-out"><b>纸上落下的东西</b>一句判断，二十字以内。</div>
+          <div class="wk-why"><b>为什么不能省：</b>没有这句，你在第 5 步会不自觉地平均用力，把“放宽准入”写得比“三次退出”更详细——恰好写反。</div>
+        </div>
+
+        <div class="wk-step scarce">
+          <div class="wk-h"><span class="wk-n">05</span><span class="wk-tt">落要点：六条，带重心</span><span class="wk-tag">这一半步出采分点</span></div>
+          <div class="wk-b">
+            <ul><li>一是放宽准入。变“一律禁摆”为“可申请”，一街一策，不搞一刀切。</li>
+            <li>二是便利办理。线上申报、自下而上受理，缩短审批时间。</li>
+            <li>三是划定边界。以“不影响交通、不扰民”为批准前提，明确经营区域、时段和音量上限。</li>
+            <li>四是动态监管。商户自检、执法抽查，一年违规三次取消资格，形成退出通道。</li>
+            <li>五是兼顾多方。统筹商户经营、居民休息和市民需求，把“容”落到具体规则里。</li>
+            <li>六是场景升级。按街区特色差异化打造，让外摆成为品牌场景而非临时摊位。</li></ul></div>
+          <div class="wk-out"><b>纸上落下的东西</b>六条，每条“环节词＋做法＋落点”，界与管两条给足字数。</div>
+          <div class="wk-why"><b>为什么不能省：</b>这是答案的骨架。字数分配要跟第 4 步的判断走，不是平均分。</div>
+        </div>
+
+        <div class="wk-step">
+          <div class="wk-h"><span class="wk-n">06</span><span class="wk-tt">定显性度：这题是 1 级</span></div>
+          <div class="wk-b">答案里一个原理名都不出现，但排序和重心全由它决定。
+            <ul><li>自查法：把“以制保宽”这句从草稿里删掉，答案还成立吗？成立，但立刻退化成六条并列，定性分丢一半。</li><li>如果这题换成“谈谈你对宽而有制的理解”，级别升到 2 级：允许点出“二者互为条件”，但仍不写“对立统一”。</li></ul></div>
+          <div class="wk-out"><b>纸上落下的东西</b>一个数字：1。写在草稿角上。</div>
+          <div class="wk-why"><b>为什么不能省：</b>级别判错，要么多写三十字原理白占字数，要么把该有的关系全丢掉。</div>
+        </div>
+
+        <div class="wk-step">
+          <div class="wk-h"><span class="wk-n">07</span><span class="wk-tt">成句：首句定调，后面按链走</span></div>
+          <div class="wk-b">首句：“B 区把‘禁摆’改成‘可申请’，再用一条能退出的规矩，把‘宽’变成了可持续的‘宽’。”
+            <ul><li>首句只干一件事：把三个字的关系说清楚，不复述题目。</li><li>后面六条不加过渡句，序号直接走，省下的字全给界和管。</li></ul></div>
+          <div class="wk-out"><b>纸上落下的东西</b>一句首句＋六条，共 280 字左右。</div>
+          <div class="wk-why"><b>为什么不能省：</b>首句是定性分所在。没有它，六条要点再全，也是“材料复述”。</div>
+        </div>
+
+        <div class="wk-step">
+          <div class="wk-h"><span class="wk-n">08</span><span class="wk-tt">反面：跳过第 2—4 步，会写成什么</span></div>
+          <div class="wk-bad"><b>典型答法：</b>“B 区坚持放管结合，既要放宽准入，又要加强监管；既要便利群众，又要维护秩序；既要有烟火气，又要不扰民，实现了宽而有制、和而能容。”<br><b>问题：</b>用题目给的词把题目重说了一遍，六个“既要又要”，零信息。缺的正是三样东西——链（六件事的先后）、界（区域时段音量）、退出（三次取消资格）。阅卷人找不到一个可采的点。</div>
+          <div class="wk-why"><b>这条最值钱：</b>“既要又要”之所以是病，不是因为不辩证，是因为它没有主次、没有条件、没有一个可执行的界。真正的辩证必须落到“靠什么机制兼顾”。</div>
+        </div>
+      </div>
+
       <div class="secbar"><div class="sb-t">六道真题的道层拆解</div><div class="sb-d">全部取自题库里已收录的河南卷，题干与要点可回题架逐题核对。看的是“判准从哪来、要点怎么归”，不是标准答案。</div></div>
       <div id="daoDemos"></div>
       <div class="secbar"><div class="sb-t">六种死法：原理最容易写成标签</div><div class="sb-d">这六条是规则批改里扣分最狠的写法，也都是我见过的真实答法。</div></div>
